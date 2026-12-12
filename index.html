@@ -1,13 +1,21 @@
 <!DOCTYPE html>
+<!-- ================================================================
+     index-lengkap.html — versi SEMUA-INTERNAL dari situs ZKY-Learn
+     Seluruh CSS, JavaScript, dan SVG sudah menyatu dalam satu berkas.
+     Latihan: pecah kembali ke berkas eksternal
+       <style>   -> css/style.css  (+ <link rel="stylesheet">)
+       <script>  -> js/data.js dan js/script.js (+ src + defer)
+       <svg>     -> assets/logo.svg dan assets/hero.svg (+ <img>)
+     ================================================================ -->
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="NusaLearn — platform belajar pemrograman web berbahasa Indonesia. Kurikulum terstruktur, mentor praktisi, proyek portofolio, dan sertifikat kelulusan.">
-  <title>NusaLearn — Kuasai Pemrograman Web dari Nol</title>
-  <link rel="stylesheet" href="styles.css" />
-  <script src="data.js" defer></script>
-  <script src="script.js" defer></script>
+  <meta name="description" content="ZKY-Learn — platform belajar pemrograman web berbahasa Indonesia. Kurikulum terstruktur, mentor praktisi, proyek portofolio, dan sertifikat kelulusan.">
+  <title>ZKY-Learn — Kuasai Pemrograman Web dari Nol</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script src="/js/data.js" defer></script>
+  <script src="/js/script.js" defer></script>
   <!-- Skrip ditempatkan sebagai blok internal tepat sebelum penutup body (lihat akhir berkas).
        Untuk latihan: pindahkan ke js/data.js dan js/script.js,
        lalu muat kembali dengan <script src="..." defer> di sini. -->
@@ -19,13 +27,13 @@
     <div class="wadah header-isi">
       <a class="logo" href="#beranda">
         <!-- SVG inline (dari assets/logo.svg) -->
-        <svg role="img" aria-label="Logo NusaLearn"  viewBox="0 0 48 48" width="40" height="40">
+        <svg role="img" aria-label="Logo ZKY-Learn"  viewBox="0 0 48 48" width="40" height="40">
   <rect width="40" height="40" rx="12" fill="#c2410c"/>
   <path d="M14 32V20l10-6 10 6v12" fill="none" stroke="#fff7ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M19 32v-8h10v8" fill="none" stroke="#fff7ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="24" cy="27" r="2" fill="#fed7aa"/>
 </svg>
-        <span>NusaLearn</span>
+        <span>ZKYLearn</span>
       </a>
       <div class="header-aksi">
         <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
@@ -61,7 +69,7 @@
       <div class="wadah hero-isi">
         <div class="hero-teks">
           <h1>Kuasai Pemrograman Web, dari Nol sampai Siap Kerja</h1>
-          <p class="lead">NusaLearn adalah platform belajar pemrograman web
+          <p class="lead">ZKY-Learn adalah platform belajar pemrograman web
              berbahasa Indonesia dengan kurikulum terstruktur, mentor praktisi,
              dan proyek nyata untuk portofolio Anda.</p>
           <p class="hero-aksi">
@@ -77,7 +85,7 @@
         </div>
         <div class="hero-media">
           <!-- SVG inline (dari assets/hero.svg) -->
-          <svg role="img" aria-label="Ilustrasi tampilan dashboard kursus NusaLearn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+          <svg role="img" aria-label="Ilustrasi tampilan dashboard kursus ZKY-Learn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#fff7ed"/>
@@ -138,12 +146,12 @@
 </svg>
         </div>
       </div>
-    </section>
+    </section>cd "Belajar Ngoding\HTML\NusaLern"
 
     <!-- ===== FITUR ===== -->
     <section id="fitur">
       <div class="wadah">
-        <h2>Kenapa Belajar di NusaLearn?</h2>
+        <h2>Kenapa Belajar di ZKY-Learn?</h2>
         <p class="subjudul-bagian">Semua yang kamu butuhkan untuk menjadi web developer.</p>
         <ul class="daftar-fitur" id="daftar-fitur"></ul>
       </div>
@@ -162,7 +170,7 @@
     <section id="testimoni">
       <div class="wadah">
         <h2>Apa Kata Alumni?</h2>
-        <p class="subjudul-bagian">Cerita nyata dari para lulusan NusaLearn.</p>
+        <p class="subjudul-bagian">Cerita nyata dari para lulusan ZKY-Learn.</p>
         <div class="daftar-testimoni" id="daftar-testimoni"></div>
       </div>
     </section>
@@ -274,7 +282,7 @@
             <input type="checkbox" id="setuju" name="setuju" value="ya" required>
             <label for="setuju">Saya menyetujui
               <a href="#">Syarat &amp; Ketentuan</a> dan
-              <a href="#">Kebijakan Privasi</a> NusaLearn.</label>
+              <a href="#">Kebijakan Privasi</a> ZKY-Learn.</label>
           </div>
           <span class="pesan-error" id="error-setuju"></span>
 
@@ -343,7 +351,7 @@
           </ul>
         </section>
       </div>
-      <p class="hak-cipta">&copy; 2026 NusaLearn. Seluruh hak cipta dilindungi.</p>
+      <p class="hak-cipta">&copy; 2026 ZKY-Learn. Seluruh hak cipta dilindungi.</p>
     </div>
   </footer>
 
